@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samirumi14-beep.github.io/earrings-auto-ad/sitemap.xml
